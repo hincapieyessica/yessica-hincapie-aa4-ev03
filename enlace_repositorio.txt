@@ -5,7 +5,7 @@ Aprendiz: Yessica Hincapié Londoño
 Proyecto: CORESA POS - Componente Front-End
 
 Enlace del repositorio GitHub:
-Pendiente por cargar en GitHub.
+https://github.com/hincapieyessica/yessica-hincapie-aa4-ev03
 
 Nota:
 El enlace será actualizado una vez el proyecto sea subido al repositorio correspondiente.
